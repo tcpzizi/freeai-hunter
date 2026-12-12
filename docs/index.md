@@ -1,6 +1,6 @@
 # Free AI Offers
 
-Updated: 2026-12-12 02:56 UTC | total: 31
+Updated: 2026-12-12 05:59 UTC | total: 31
 
 | Score | Vendor | Type | Value | Verify | Link |
 |---|---|---|---|---|---|
@@ -9,6 +9,7 @@ Updated: 2026-12-12 02:56 UTC | total: 31
 | 34.9 | huggingface.co | free_credits | $2 | verified | [open](https://huggingface.co/pricing) |
 | 34.2 | bolt.new | free_credits | $216 | likely | [open](https://bolt.new/pricing) |
 | 30.3 | anthropic.com | permanent_free_tier | Free plan ($0) | likely | [open](https://anthropic.com/pricing) |
+| 30.3 | the-decoder.com | permanent_free_tier | Free plan ($0) | likely | [open](https://the-decoder.com/deepseek-v4-1-flash-1017-beats-larger-rivals-in-agentic-tasks-while-once-again-massively-cutting-per-task-costs/) |
 | 29.9 | notion.com | student | ? | verified | [open](https://notion.com/students) |
 | 29.6 | openrouter.ai | free_credits | $25 | likely | [open](https://openrouter.ai/pricing) |
 | 29.6 | mistral.ai | free_credits | $25 | likely | [open](https://mistral.ai/pricing) |
@@ -21,7 +22,6 @@ Updated: 2026-12-12 02:56 UTC | total: 31
 | 18.9 | together.ai | permanent_free_tier | Free plan ($0) | unconfirmed | [open](https://together.ai/pricing) |
 | 18.9 | novita.ai | permanent_free_tier | Free plan ($0) | unconfirmed | [open](https://novita.ai/pricing) |
 | 18.9 | deepinfra.com | permanent_free_tier | Free plan ($0) | unconfirmed | [open](https://deepinfra.com/pricing) |
-| 18.9 | the-decoder.com | permanent_free_tier | Free plan ($0) | unconfirmed | [open](https://the-decoder.com/deepseek-v4-1-flash-1017-beats-larger-rivals-in-agentic-tasks-while-once-again-massively-cutting-per-task-costs/) |
 | 18.0 | github.com | free_credits | $10 credit | unconfirmed | [open](https://github.com/tessaryai/tessary) |
 | 17.9 | together.ai | free_credits | $9 | unconfirmed | [open](https://together.ai/pricing) |
 | 17.7 | titan-ai.co | free_credits | $5 | unconfirmed | [open](https://titan-ai.co/) |
