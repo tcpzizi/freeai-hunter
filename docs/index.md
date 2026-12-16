@@ -1,10 +1,11 @@
 # Free AI Offers
 
-Updated: 2026-12-16 17:34 UTC | total: 31
+Updated: 2026-12-16 21:15 UTC | total: 31
 
 | Score | Vendor | Type | Value | Verify | Link |
 |---|---|---|---|---|---|
 | 37.8 | assemblyai.com | permanent_free_tier | Free plan ($0) | verified | [open](https://assemblyai.com/pricing) |
+| 37.8 | novita.ai | permanent_free_tier | Free plan ($0) | verified | [open](https://novita.ai/pricing) |
 | 37.8 | vercel.com | permanent_free_tier | Free plan ($0) | verified | [open](https://vercel.com/pricing) |
 | 34.9 | huggingface.co | free_credits | $2 | verified | [open](https://huggingface.co/pricing) |
 | 34.2 | bolt.new | free_credits | $216 | likely | [open](https://bolt.new/pricing) |
@@ -20,7 +21,6 @@ Updated: 2026-12-16 17:34 UTC | total: 31
 | 19.3 | usemerlin.ai | free_credits | $59 | unconfirmed | [open](https://usemerlin.ai) |
 | 18.9 | baseten.co | permanent_free_tier | Free plan ($0) | unconfirmed | [open](https://baseten.co/pricing) |
 | 18.9 | together.ai | permanent_free_tier | Free plan ($0) | unconfirmed | [open](https://together.ai/pricing) |
-| 18.9 | novita.ai | permanent_free_tier | Free plan ($0) | unconfirmed | [open](https://novita.ai/pricing) |
 | 18.9 | deepinfra.com | permanent_free_tier | Free plan ($0) | unconfirmed | [open](https://deepinfra.com/pricing) |
 | 18.0 | github.com | free_credits | $10 credit | unconfirmed | [open](https://github.com/tessaryai/tessary) |
 | 17.9 | together.ai | free_credits | $9 | unconfirmed | [open](https://together.ai/pricing) |
