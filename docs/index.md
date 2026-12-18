@@ -1,6 +1,6 @@
 # Free AI Offers
 
-Updated: 2026-12-18 05:23 UTC | total: 31
+Updated: 2026-12-18 05:39 UTC | total: 31
 
 | Score | Vendor | Type | Value | Verify | Link |
 |---|---|---|---|---|---|
@@ -21,6 +21,7 @@ Updated: 2026-12-18 05:23 UTC | total: 31
 | 18.9 | baseten.co | permanent_free_tier | Free plan ($0) | unconfirmed | [open](https://baseten.co/pricing) |
 | 18.9 | together.ai | permanent_free_tier | Free plan ($0) | unconfirmed | [open](https://together.ai/pricing) |
 | 18.9 | deepinfra.com | permanent_free_tier | Free plan ($0) | unconfirmed | [open](https://deepinfra.com/pricing) |
+| 18.9 | the-decoder.com | permanent_free_tier | Free plan ($0) | unconfirmed | [open](https://the-decoder.com/deepseek-v4-1-flash-1017-beats-larger-rivals-in-agentic-tasks-while-once-again-massively-cutting-per-task-costs/) |
 | 18.0 | github.com | free_credits | $10 credit | unconfirmed | [open](https://github.com/tessaryai/tessary) |
 | 17.9 | together.ai | free_credits | $9 | unconfirmed | [open](https://together.ai/pricing) |
 | 17.7 | titan-ai.co | free_credits | $5 | unconfirmed | [open](https://titan-ai.co/) |
@@ -29,7 +30,6 @@ Updated: 2026-12-18 05:23 UTC | total: 31
 | 15.3 | ycombinator.com | student | $20 | unconfirmed | [open](https://www.ycombinator.com/blog/the-yc-ai-student-starter-pack/) |
 | 13.8 | apple.com | free_trial | $49 | unconfirmed | [open](https://apps.apple.com/us/app/halo-personal-ai/id6783715054) |
 | 13.2 | google.dev | permanent_free_tier | Free plan ($0) | unverifiable | [open](https://ai.google.dev/pricing) |
-| 13.2 | the-decoder.com | permanent_free_tier | Free plan ($0) | unverifiable | [open](https://the-decoder.com/deepseek-v4-1-flash-1017-beats-larger-rivals-in-agentic-tasks-while-once-again-massively-cutting-per-task-costs/) |
 | 12.7 | google.dev | free_credits | $14 | unverifiable | [open](https://ai.google.dev/pricing) |
 | 8.4 | v0.app | student | ? | unverifiable | [open](https://v0.app/students) |
 | 6.8 | theverge.com | other | $4 | unconfirmed | [open](https://www.theverge.com/ai-artificial-intelligence/1005451/google-gemini-free-flash-lite-only) |
