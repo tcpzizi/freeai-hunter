@@ -1,6 +1,6 @@
 # Free AI Offers
 
-Updated: 2026-12-20 01:59 UTC | total: 31
+Updated: 2026-12-20 05:21 UTC | total: 30
 
 | Score | Vendor | Type | Value | Verify | Link |
 |---|---|---|---|---|---|
@@ -15,7 +15,6 @@ Updated: 2026-12-20 01:59 UTC | total: 31
 | 29.6 | mistral.ai | free_credits | $25 | likely | [open](https://mistral.ai/pricing) |
 | 29.3 | replit.com | free_credits | $20 | likely | [open](https://replit.com/pricing) |
 | 28.3 | zed.dev | free_credits | $5 | likely | [open](https://zed.dev/pricing) |
-| 24.0 | elevenlabs.io | student | ? | verified | [open](https://elevenlabs.io/students) |
 | 23.6 | elevenlabs.io | free_credits | $22 | likely | [open](https://elevenlabs.io/students) |
 | 19.3 | usemerlin.ai | free_credits | $59 | unconfirmed | [open](https://usemerlin.ai) |
 | 18.9 | baseten.co | permanent_free_tier | Free plan ($0) | unconfirmed | [open](https://baseten.co/pricing) |
