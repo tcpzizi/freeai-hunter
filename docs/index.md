@@ -1,6 +1,6 @@
 # Free AI Offers
 
-Updated: 2026-12-20 14:35 UTC | total: 30
+Updated: 2026-12-20 17:26 UTC | total: 29
 
 | Score | Vendor | Type | Value | Verify | Link |
 |---|---|---|---|---|---|
@@ -26,7 +26,6 @@ Updated: 2026-12-20 14:35 UTC | total: 30
 | 17.7 | titan-ai.co | free_credits | $5 | unconfirmed | [open](https://titan-ai.co/) |
 | 17.4 | baseten.co | free_credits | $2 | unconfirmed | [open](https://baseten.co/pricing) |
 | 17.3 | together.ai | free_credits | $1 | unconfirmed | [open](https://together.ai/pricing) |
-| 15.3 | ycombinator.com | student | $20 | unconfirmed | [open](https://www.ycombinator.com/blog/the-yc-ai-student-starter-pack/) |
 | 13.8 | apple.com | free_trial | $49 | unconfirmed | [open](https://apps.apple.com/us/app/halo-personal-ai/id6783715054) |
 | 13.2 | google.dev | permanent_free_tier | Free plan ($0) | unverifiable | [open](https://ai.google.dev/pricing) |
 | 12.7 | google.dev | free_credits | $14 | unverifiable | [open](https://ai.google.dev/pricing) |
