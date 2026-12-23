@@ -1,6 +1,6 @@
 # Free AI Offers
 
-Updated: 2026-12-23 15:51 UTC | total: 28
+Updated: 2026-12-23 19:10 UTC | total: 26
 
 | Score | Vendor | Type | Value | Verify | Link |
 |---|---|---|---|---|---|
@@ -10,8 +10,8 @@ Updated: 2026-12-23 15:51 UTC | total: 28
 | 34.9 | huggingface.co | free_credits | $2 | verified | [open](https://huggingface.co/pricing) |
 | 34.2 | bolt.new | free_credits | $216 | likely | [open](https://bolt.new/pricing) |
 | 30.3 | anthropic.com | permanent_free_tier | Free plan ($0) | likely | [open](https://anthropic.com/pricing) |
+| 30.3 | the-decoder.com | permanent_free_tier | Free plan ($0) | likely | [open](https://the-decoder.com/deepseek-v4-1-flash-1017-beats-larger-rivals-in-agentic-tasks-while-once-again-massively-cutting-per-task-costs/) |
 | 29.9 | notion.com | student | ? | verified | [open](https://notion.com/students) |
-| 29.6 | openrouter.ai | free_credits | $25 | likely | [open](https://openrouter.ai/pricing) |
 | 29.6 | mistral.ai | free_credits | $25 | likely | [open](https://mistral.ai/pricing) |
 | 29.3 | replit.com | free_credits | $20 | likely | [open](https://replit.com/pricing) |
 | 28.3 | zed.dev | free_credits | $5 | likely | [open](https://zed.dev/pricing) |
@@ -20,7 +20,6 @@ Updated: 2026-12-23 15:51 UTC | total: 28
 | 18.9 | baseten.co | permanent_free_tier | Free plan ($0) | unconfirmed | [open](https://baseten.co/pricing) |
 | 18.9 | together.ai | permanent_free_tier | Free plan ($0) | unconfirmed | [open](https://together.ai/pricing) |
 | 18.9 | deepinfra.com | permanent_free_tier | Free plan ($0) | unconfirmed | [open](https://deepinfra.com/pricing) |
-| 18.9 | the-decoder.com | permanent_free_tier | Free plan ($0) | unconfirmed | [open](https://the-decoder.com/deepseek-v4-1-flash-1017-beats-larger-rivals-in-agentic-tasks-while-once-again-massively-cutting-per-task-costs/) |
 | 18.0 | github.com | free_credits | $10 credit | unconfirmed | [open](https://github.com/tessaryai/tessary) |
 | 17.9 | together.ai | free_credits | $9 | unconfirmed | [open](https://together.ai/pricing) |
 | 17.7 | titan-ai.co | free_credits | $5 | unconfirmed | [open](https://titan-ai.co/) |
@@ -28,7 +27,6 @@ Updated: 2026-12-23 15:51 UTC | total: 28
 | 13.8 | apple.com | free_trial | $49 | unconfirmed | [open](https://apps.apple.com/us/app/halo-personal-ai/id6783715054) |
 | 13.2 | google.dev | permanent_free_tier | Free plan ($0) | unverifiable | [open](https://ai.google.dev/pricing) |
 | 12.7 | google.dev | free_credits | $14 | unverifiable | [open](https://ai.google.dev/pricing) |
-| 8.4 | v0.app | student | ? | unverifiable | [open](https://v0.app/students) |
 | 6.8 | theverge.com | other | $4 | unconfirmed | [open](https://www.theverge.com/ai-artificial-intelligence/1005451/google-gemini-free-flash-lite-only) |
 | 6.7 | simonwillison.net | other | $1 | unconfirmed | [open](https://simonwillison.net/2026/Sep/28/claude-sonnet-5-5/) |
 | 5.9 | netlumi.com | other | $249 | unverifiable | [open](https://app.netlumi.com) |
