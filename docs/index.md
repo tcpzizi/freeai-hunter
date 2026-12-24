@@ -1,6 +1,6 @@
 # Free AI Offers
 
-Updated: 2026-12-24 01:32 UTC | total: 26
+Updated: 2026-12-24 06:26 UTC | total: 25
 
 | Score | Vendor | Type | Value | Verify | Link |
 |---|---|---|---|---|---|
@@ -23,7 +23,6 @@ Updated: 2026-12-24 01:32 UTC | total: 26
 | 18.0 | github.com | free_credits | $10 credit | unconfirmed | [open](https://github.com/tessaryai/tessary) |
 | 17.9 | together.ai | free_credits | $9 | unconfirmed | [open](https://together.ai/pricing) |
 | 17.7 | titan-ai.co | free_credits | $5 | unconfirmed | [open](https://titan-ai.co/) |
-| 17.3 | together.ai | free_credits | $1 | unconfirmed | [open](https://together.ai/pricing) |
 | 13.8 | apple.com | free_trial | $49 | unconfirmed | [open](https://apps.apple.com/us/app/halo-personal-ai/id6783715054) |
 | 13.2 | google.dev | permanent_free_tier | Free plan ($0) | unverifiable | [open](https://ai.google.dev/pricing) |
 | 12.7 | google.dev | free_credits | $14 | unverifiable | [open](https://ai.google.dev/pricing) |
