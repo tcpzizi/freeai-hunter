@@ -1,6 +1,6 @@
 # Free AI Offers
 
-Updated: 2026-12-28 06:55 UTC | total: 25
+Updated: 2026-12-28 07:00 UTC | total: 24
 
 | Score | Vendor | Type | Value | Verify | Link |
 |---|---|---|---|---|---|
@@ -27,5 +27,4 @@ Updated: 2026-12-28 06:55 UTC | total: 25
 | 13.2 | google.dev | permanent_free_tier | Free plan ($0) | unverifiable | [open](https://ai.google.dev/pricing) |
 | 12.7 | google.dev | free_credits | $14 | unverifiable | [open](https://ai.google.dev/pricing) |
 | 6.8 | theverge.com | other | $4 | unconfirmed | [open](https://www.theverge.com/ai-artificial-intelligence/1005451/google-gemini-free-flash-lite-only) |
-| 6.7 | simonwillison.net | other | $1 | unconfirmed | [open](https://simonwillison.net/2026/Sep/28/claude-sonnet-5-5/) |
 | 5.9 | netlumi.com | other | $249 | unverifiable | [open](https://app.netlumi.com) |
