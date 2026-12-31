@@ -10,6 +10,7 @@ Updated: 2026-12-31 20:01 UTC | total: 21
 | 34.9 | huggingface.co | free_credits | $2 | verified | [open](https://huggingface.co/pricing) |
 | 34.2 | bolt.new | free_credits | $216 | likely | [open](https://bolt.new/pricing) |
 | 30.3 | anthropic.com | permanent_free_tier | Free plan ($0) | likely | [open](https://anthropic.com/pricing) |
+| 30.3 | the-decoder.com | permanent_free_tier | Free plan ($0) | likely | [open](https://the-decoder.com/deepseek-v4-1-flash-1017-beats-larger-rivals-in-agentic-tasks-while-once-again-massively-cutting-per-task-costs/) |
 | 29.9 | notion.com | student | ? | verified | [open](https://notion.com/students) |
 | 29.6 | mistral.ai | free_credits | $25 | likely | [open](https://mistral.ai/pricing) |
 | 29.3 | replit.com | free_credits | $20 | likely | [open](https://replit.com/pricing) |
@@ -22,6 +23,5 @@ Updated: 2026-12-31 20:01 UTC | total: 21
 | 17.7 | titan-ai.co | free_credits | $5 | unconfirmed | [open](https://titan-ai.co/) |
 | 13.8 | apple.com | free_trial | $49 | unconfirmed | [open](https://apps.apple.com/us/app/halo-personal-ai/id6783715054) |
 | 13.2 | google.dev | permanent_free_tier | Free plan ($0) | unverifiable | [open](https://ai.google.dev/pricing) |
-| 13.2 | the-decoder.com | permanent_free_tier | Free plan ($0) | unverifiable | [open](https://the-decoder.com/deepseek-v4-1-flash-1017-beats-larger-rivals-in-agentic-tasks-while-once-again-massively-cutting-per-task-costs/) |
 | 12.7 | google.dev | free_credits | $14 | unverifiable | [open](https://ai.google.dev/pricing) |
 | 6.8 | theverge.com | other | $4 | unconfirmed | [open](https://www.theverge.com/ai-artificial-intelligence/1005451/google-gemini-free-flash-lite-only) |
