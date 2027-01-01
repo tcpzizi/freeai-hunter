@@ -1,6 +1,6 @@
 # Free AI Offers
 
-Updated: 2027-01-01 01:28 UTC | total: 21
+Updated: 2027-01-01 07:18 UTC | total: 20
 
 | Score | Vendor | Type | Value | Verify | Link |
 |---|---|---|---|---|---|
@@ -11,7 +11,6 @@ Updated: 2027-01-01 01:28 UTC | total: 21
 | 34.2 | bolt.new | free_credits | $216 | likely | [open](https://bolt.new/pricing) |
 | 30.3 | anthropic.com | permanent_free_tier | Free plan ($0) | likely | [open](https://anthropic.com/pricing) |
 | 30.3 | the-decoder.com | permanent_free_tier | Free plan ($0) | likely | [open](https://the-decoder.com/deepseek-v4-1-flash-1017-beats-larger-rivals-in-agentic-tasks-while-once-again-massively-cutting-per-task-costs/) |
-| 29.9 | notion.com | student | ? | verified | [open](https://notion.com/students) |
 | 29.6 | mistral.ai | free_credits | $25 | likely | [open](https://mistral.ai/pricing) |
 | 29.3 | replit.com | free_credits | $20 | likely | [open](https://replit.com/pricing) |
 | 19.3 | usemerlin.ai | free_credits | $59 | unconfirmed | [open](https://usemerlin.ai) |
